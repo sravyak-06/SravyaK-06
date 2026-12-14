@@ -1,4 +1,4 @@
-# Hi, I'm Sravya Kallakuri! 👋
+# Hi, I'm Sravya Kallakuri! 
 
 ### B.Tech Computer Science & Engineering Student | Aspiring Software Developer | AI & ML Enthusiast
 
