@@ -121,7 +121,7 @@ Technologies: Python, OpenCV, Computer Vision, MediaPipe
 
 - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/sravya-kallakuri-0a34b2290)
 - GitHub: [My GitHub Profile](https://github.com/sravyak-06)
-- Email: YOUR_EMAIL_ADDRESS
+- Email: sravyakallakuri12@gmail.com
 
 ---
 
