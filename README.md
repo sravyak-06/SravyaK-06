@@ -77,8 +77,13 @@
 
 - Worked on automating incident lifecycle management.
 - Focused on streamlining incident workflows and improving process efficiency.
+### 4. Gesture Volume Control Using Hand Gestures
+Technologies: Python, OpenCV, Computer Vision, MediaPipe
+- Developed a real-time volume control application using hand gestures and computer vision.
+- Integrated hand tracking to detect finger movements and control system volume dynamically.
+- Enabled touch-free volume adjustment using hand gestures, providing an intuitive user experience.
 
-### 4. Image to Pencil Sketch Art Generator
+### 5. Image to Pencil Sketch Art Generator
 **Technologies:** Python, GUI, Image Processing
 
 - Developed a GUI-based Python application.
